@@ -1,2 +1,2 @@
-**Q:**
-A:
+**Q: Are there any plans to port SDT to iOS/Android devices?**\
+A: No. Due to the limited functionality available on mobile devices (specifically iOS devices) a full-feature version of SDT will never be made available on mobile.
